@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+TexasHoldem.html text eol=lf -diff
+/dist/src/*.js text eol=lf

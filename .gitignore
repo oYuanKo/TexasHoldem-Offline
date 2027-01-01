@@ -1,0 +1,43 @@
+# Local dependencies and tooling
+node_modules/
+coverage/
+*.log
+*.tsbuildinfo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.lnk
+*.url
+*.bak
+*.tmp
+*.zip
+.env
+.env.*
+.npmrc
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Personal game files, including snapshots and renamed exports
+*.csv
+*.json
+!/package.json
+!/package-lock.json
+!/tsconfig.json
+!/tsconfig.test.json
+*.private.*
+saves/
+exports/
+reports/
+artifacts/
+test-results/
+playwright-report/
+*.har
+
+# Only ship the runtime needed by the offline game
+/dist/*
+!/dist/src/
+/dist/src/*
+!/dist/src/*.js

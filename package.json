@@ -1,0 +1,32 @@
+{
+  "name": "texas-holdem-core",
+  "version": "0.9.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.11.0"
+  },
+  "exports": "./dist/src/index.js",
+  "imports": {
+    "#engine/*": {
+      "types": "./src/*.ts",
+      "default": "./dist/src/*.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc -p tsconfig.test.json",
+    "test": "npm run build && node --experimental-strip-types --test test/*.test.ts test/*.property.ts test/*.mjs",
+    "test:offline": "node --experimental-strip-types --test test/*.test.ts test/*.mjs",
+    "table": "node scripts/build-table.mjs",
+    "table:check": "node scripts/build-table.mjs --check",
+    "check:public": "node scripts/check-public.mjs",
+    "census": "node --experimental-strip-types scripts/census.ts",
+    "simulate": "node --experimental-strip-types scripts/simulate.ts"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.30",
+    "fast-check": "4.3.0",
+    "typescript": "5.9.3"
+  }
+}

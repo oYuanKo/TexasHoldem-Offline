@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#18181a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23242427'/%3E%3Cpath fill='%23bbc8d9' d='M16 3C13 8 4 11 4 18C4 23 10 26 15 21L12 28H20L17 21C22 26 28 23 28 18C28 11 19 8 16 3Z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./table.css">
+  <link rel="stylesheet" href="./lobby.css">
+  <link rel="stylesheet" href="./replay.css">
+  <link rel="stylesheet" href="./motion.css">
+  <link rel="stylesheet" href="./compact.css">
+  <title>Texa’s Hold’em · 0.9.1</title>
+</head>
+<body>
+  <div id="screen" class="home">
+  <nav id="nav"></nav>
+  <main>
+    <header id="head"></header>
+    <div id="turn-bar">
+      <section id="flow" aria-label="行动顺序"></section>
+      <label class="auto-next"><span id="autoLabel"></span><input type="checkbox" role="switch" id="autoNext"></label>
+    </div>
+    <section id="table" aria-label="Table"></section>
+    <section id="dock" aria-live="polite"></section>
+  </main>
+  <aside>
+    <div class="rail-title" id="log-title"></div>
+    <section id="log" tabindex="0"></section>
+    <div class="rail-title chat-title" id="chat-title"></div>
+    <section id="chat" aria-live="polite"></section>
+  </aside>
+  <div id="lobby"></div>
+  <div id="shade" hidden></div>
+  </div>
+  <dialog id="dialog"></dialog>
+  <noscript>请启用 JavaScript 后重新打开牌桌。</noscript>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
